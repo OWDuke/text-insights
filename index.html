@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Text Insights</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Text Insights</h1>
+      <p class="sub">Вставте текст — отримайте статистику одразу.</p>
+    </header>
+
+    <textarea id="input" placeholder="Встав або напиши текст тут..."></textarea>
+
+    <div class="stats" id="stats">
+      <div class="stat">
+        <span class="stat-value" id="wordCount">0</span>
+        <span class="stat-label">слів</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="charCount">0</span>
+        <span class="stat-label">символів</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="sentenceCount">0</span>
+        <span class="stat-label">речень</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="readingTime">0</span>
+        <span class="stat-label">хв читання</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="avgWordLen">0</span>
+        <span class="stat-label">символів/слово</span>
+      </div>
+    </div>
+
+    <section class="top-words">
+      <h2>Топ-10 слів</h2>
+      <ol id="topWords" class="word-list"></ol>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
