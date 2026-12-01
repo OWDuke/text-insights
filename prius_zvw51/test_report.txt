@@ -1,0 +1,10 @@
+Front_Bumper collection objects: ['FB_Cutter_DRL_Housing_L', 'FB_Cutter_DRL_Housing_R', 'FB_Cutter_LowerGrille', 'Front_Bumper', 'Front_Bumper_DRL_Housing_L', 'Front_Bumper_DRL_Housing_R', 'Front_Bumper_DRL_LED_L', 'Front_Bumper_DRL_LED_R', 'Front_Bumper_Emblem', 'Front_Bumper_Flanges', 'Front_Bumper_Grille_Insert', 'Front_Bumper_Grille_Mesh']
+Other mesh objects: 46
+TEST dependencies of body on bumper: PASS (none)
+Front_Bumper: verts=26579 faces=26312 non_manifold_edges=297 bbox_mm X[-871,871] Y[-925,-310] Z[229,782] (world, body raised)
+Front_Bumper_Flanges: verts=701 faces=390 non_manifold_edges=0 bbox_mm X[-702,702] Y[-925,-715] Z[276,656] (world, body raised)
+TEST hide bumper -> other meshes unchanged: PASS
+TEST delete bumper -> other meshes unchanged: PASS
+TEST re-import exported OBJ as replacement: imported objects = ['Front_Bumper', 'Front_Bumper_DRL_Housing_L', 'Front_Bumper_DRL_Housing_R', 'Front_Bumper_DRL_LED_L', 'Front_Bumper_DRL_LED_R', 'Front_Bumper_Emblem', 'Front_Bumper_Flanges', 'Front_Bumper_Grille_Insert', 'Front_Bumper_Grille_Mesh']
+  replacement fascia Front_Bumper: world Z range mm [165,719]
+STL: 2.8 MB, 55064 triangles (binary, mm)

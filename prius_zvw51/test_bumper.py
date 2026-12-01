@@ -57,11 +57,11 @@ for n in ('Front_Bumper', 'Front_Bumper_Flanges'):
 
 # 3. hide
 for o in fb.all_objects:
-    o.hide_set(True); o.hide_render = True
+    o.hide_viewport = True; o.hide_render = True
 after_hide = {o.name: mesh_hash(o) for o in others}
 log('TEST hide bumper -> other meshes unchanged:', 'PASS' if after_hide == before else 'FAIL')
 for o in fb.all_objects:
-    o.hide_set(False)
+    o.hide_viewport = False
 
 # 4. delete
 for o in list(fb.all_objects):
