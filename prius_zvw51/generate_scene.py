@@ -332,6 +332,45 @@ def bisect_seams(bm):
         bmesh.ops.bisect_plane(bm, geom=geom, plane_co=(0, 0, z), plane_no=(0, 0, 1), dist=1e-5)
 
 
+def clean_labels(bm, flab, iters=3):
+    """Remove isolated faces / spikes: a face whose label is shared by fewer than 2 of its
+    edge-neighbours takes the majority label of those neighbours."""
+    for _ in range(iters):
+        changed = 0
+        for f in bm.faces:
+            nb = [flab[g.index] for e in f.edges for g in e.link_faces if g is not f]
+            if not nb:
+                continue
+            if nb.count(flab[f.index]) < 2:
+                best = max(set(nb), key=nb.count)
+                if best != flab[f.index] and not best.startswith('Wheel') and not flab[f.index].startswith('Wheel'):
+                    flab[f.index] = best; changed += 1
+        if not changed:
+            break
+
+
+def smooth_seams(bm, flab, iters=12):
+    """Laplacian-smooth every seam polyline (edges between differently-labelled faces) so the
+    stair-steps of face-wise classification become smooth curves; re-project onto the surface."""
+    bvh = BVHTree.FromBMesh(bm)
+    seam_e = [e for e in bm.edges if len(e.link_faces) == 2 and
+              flab[e.link_faces[0].index] != flab[e.link_faces[1].index]]
+    nbr = {}
+    for e in seam_e:
+        a, b = e.verts
+        nbr.setdefault(a, []).append(b); nbr.setdefault(b, []).append(a)
+    movable = [v for v, n in nbr.items() if len(n) == 2 and
+               len({flab[f.index] for f in v.link_faces}) == 2 and not v.is_boundary]
+    for _ in range(iters):
+        new = {}
+        for v in movable:
+            a, b = nbr[v]
+            new[v] = v.co * 0.5 + (a.co + b.co) * 0.25
+        for v, co in new.items():
+            hit = bvh.find_nearest(co)
+            v.co = hit[0] if hit[0] is not None else co
+
+
 def snap_curved_seams(bm, flab):
     """Move vertices lying on curved seams (headlight outline, hood front edge) onto the
     analytic seam curve, then re-project them onto the original surface."""
@@ -850,7 +889,9 @@ def build(out_dir):
     for f in bm.faces:
         c = f.calc_center_median(); n = f.normal
         flab.append(classify(c, n, f.material_index in well_idx))
+    clean_labels(bm, flab)
     snap_curved_seams(bm, flab)
+    smooth_seams(bm, flab)
     for i, lab in enumerate(flab):
         labels.setdefault(lab, []).append(i)
     parts = {}
