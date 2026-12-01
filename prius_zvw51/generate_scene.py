@@ -434,8 +434,10 @@ def classify(c, n, is_well):
         if sl in SIDE_PART:
             return sided(SIDE_PART[sl])
         # outside silhouette regions (e.g. arch lips, roof edge)
+        if L < FA - ARCH_F['r']:
+            return 'Front_Bumper' if z < ZBELT(L) - 0.08 else 'Fender_' + side
         if L < FA + 0.5:
-            return 'Fender_' + side if z > 0.35 else 'Front_Bumper'
+            return 'Fender_' + side if z > 0.35 else 'Body'
         return 'Body'
     # ---- rear-facing ----
     if ny > 0.35 and L > 3.9:
@@ -477,6 +479,32 @@ def clean_labels(bm, flab, iters=3):
                 best = max(set(nb), key=nb.count)
                 if best != flab[f.index] and not best.startswith('Wheel') and not flab[f.index].startswith('Wheel'):
                     flab[f.index] = best; changed += 1
+        if not changed:
+            break
+
+
+def merge_islands(bm, flab, min_faces=60):
+    """Reassign small connected fragments of a label to the surrounding label."""
+    for _ in range(3):
+        seen = [False] * len(flab); changed = 0
+        for f0 in bm.faces:
+            if seen[f0.index]:
+                continue
+            lab = flab[f0.index]; comp = [f0]; seen[f0.index] = True; k = 0
+            while k < len(comp):
+                f = comp[k]; k += 1
+                for e in f.edges:
+                    for g in e.link_faces:
+                        if not seen[g.index] and flab[g.index] == lab:
+                            seen[g.index] = True; comp.append(g)
+            if len(comp) < min_faces and not lab.startswith('Wheel'):
+                cs = set(f.index for f in comp)
+                nb = [flab[g.index] for f in comp for e in f.edges for g in e.link_faces if g.index not in cs]
+                if nb:
+                    best = max(set(nb), key=nb.count)
+                    for f in comp:
+                        flab[f.index] = best
+                    changed += 1
         if not changed:
             break
 
@@ -912,6 +940,8 @@ def build(out_dir):
     bm = bmesh.new(); bm.from_mesh(vol.data); bm.normal_update(); bm.faces.ensure_lookup_table()
     well_idx = [i for i, m in enumerate(vol.data.materials) if m and m.name.startswith('Wheel_Well')]
     flab = [classify(f.calc_center_median(), f.normal, f.material_index in well_idx) for f in bm.faces]
+    clean_labels(bm, flab)
+    merge_islands(bm, flab)
     clean_labels(bm, flab)
     smooth_seams(bm, flab)
     labels = {}
