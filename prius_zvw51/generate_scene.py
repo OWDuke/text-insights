@@ -98,6 +98,17 @@ def front_taper(L, z):
     return 1.0 - s * 0.09 * (1 - t * t * (3 - 2 * t))
 
 
+_FIT_FN = os.path.join(REF, 'front_fit.json')
+FIT = json.load(open(_FIT_FN)) if os.path.exists(_FIT_FN) else {'z': [0, 2], 'k': [1, 1]}
+
+
+def front_fit(L, z):
+    """width correction of the front end, fitted to the photo silhouette (fit_front.py)."""
+    k = float(np.interp(z, FIT['z'], FIT['k']))
+    w = 1.0 if L < 0.75 else max(0.0, 1 - (L - 0.75) / 0.30)
+    return 1 + (k - 1) * w
+
+
 def cap_h(L):
     """crown height of hood / windshield / roof / hatch."""
     return float(np.interp(L, [0, 0.4, 1.1, 1.6, 2.2, 3.4, 4.2, LEN], [0.02, 0.035, 0.04, 0.055, 0.065, 0.06, 0.04, 0.02]))
@@ -122,6 +133,7 @@ def half_w(L, z):
     else:
         w = min(WGH(dz), WBELT)
     w *= front_taper(L, z)
+    w *= front_fit(L, z)
     w *= superell(L, NOSE_AF(z), 2.3)
     w *= superell(LEN - L, TAIL_AR(z), 3.0)
     return w
@@ -743,11 +755,11 @@ def build_front_bumper(bumper, body_volume, M, C, CC):
             xc = sum(xs) / len(xs); zlo, zhi = min(zs), max(zs)
             bm = bmesh.new()
             for k in range(3):
-                zz = zlo + (zhi - zlo) * (0.18 + 0.13 * k)
+                zz = zlo + (zhi - zlo) * (0.61 - 0.095 * k)       # 3 LED dots (photo)
                 bmesh.ops.create_uvsphere(bm, u_segments=16, v_segments=8, radius=0.011,
                                           matrix=Matrix.Translation((xc, yb - 0.012, zz)))
             bmesh.ops.create_uvsphere(bm, u_segments=20, v_segments=10, radius=0.022,
-                                      matrix=Matrix.Translation((xc, yb - 0.015, zlo + (zhi - zlo) * 0.68)))
+                                      matrix=Matrix.Translation((xc, yb - 0.015, zlo + (zhi - zlo) * 0.78)))
             me = mesh_from_bm(bm, 'Front_Bumper_' + nm + '_LEDs'); me.materials.append(M['led'])
             new_obj(me.name, me, C, bumper.parent)
     # emblem

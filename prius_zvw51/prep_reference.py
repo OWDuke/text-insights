@@ -112,7 +112,9 @@ def front():
            (285, 530, 0.9), (276, 560, 0.92), (272, 600, 0.95), (271, 640, 0.95), (272, 680, 0.95),
            (276, 700, 0.9), (284, 712, 0.8)]
     envelope = [[float(hc - (y - yc) * (D + d) / F), float((cx - x) * (D + d) / F), d] for x, y, d in env]
-    return dict(front_cam=dict(F=float(F), D=float(D), hc=float(hc), yc=float(yc), cx=cx, W=W, H=H),
+    real_edge = [(230, 430), (275, 390), (350, 360), (390, 330), (406, 322), (425, 312), (455, 287),
+                 (480, 272), (500, 269), (550, 266), (600, 267), (650, 271), (700, 275), (710, 280)]
+    return dict(front_real_edge=real_edge, front_cam=dict(F=float(F), D=float(D), hc=float(hc), yc=float(yc), cx=cx, W=W, H=H),
                 front_label_names=['none'] + names, hood_edge_px=hood_edge, front_envelope=envelope,
                 emblem=dict(cx=640, cy=543, rx=38, ry=29))
 
