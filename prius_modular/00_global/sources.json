@@ -1,0 +1,303 @@
+{
+ "local_files": [
+  {
+   "local_file": "references/photos/REAL_side_left_Dambrans_CC_BY_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(1).jpg",
+   "license": "CC BY 2.0",
+   "author": "Kārlis Dambrāns",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_front3q_left_Dambrans_CC_BY_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius.jpg",
+   "license": "CC BY 2.0",
+   "author": "Kārlis Dambrāns",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_front3q_right_far_Dambrans_CC_BY_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(2).jpg",
+   "license": "CC BY 2.0",
+   "author": "Kārlis Dambrāns",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_front3q_right_ZVW50L_Dambrans_CC_BY_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_(ZVW50L)_Hybrid_liftback_(2016-04-02)_01.jpg",
+   "license": "CC BY 2.0",
+   "author": "Kārlis Dambrāns",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_front_Dambrans_CC_BY_2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_fv.jpg",
+   "license": "CC BY 2.0",
+   "author": "Kārlis Dambrāns",
+   "kind": "perspective photograph",
+   "downloaded": "prior session"
+  },
+  {
+   "local_file": "references/photos/REAL_front_garage_Mariordo_CC_BY_SA_4.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:2016_Prius_4th_gen_BSB_2635.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_front_red_JDM_Negawa_CC_BY_SA_4.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:TOYOTA_Prius_Front_by_Emotional-Led_New.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "Kotaro Negawa",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/REAL_rear3q_Hildebrand_CC_BY_SA_4.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_rear.JPG",
+   "license": "CC BY-SA 4.0",
+   "author": "Ryan Hildebrand",
+   "kind": "perspective photograph",
+   "downloaded": "2026-12-02 (1280 px thumbnail)"
+  },
+  {
+   "local_file": "references/photos/blueprint_side_getoutlines_CC_BY_4.png",
+   "source": "https://getoutlines.com/blueprints/19538/2016-toyota-prius-tag-blueprints",
+   "license": "CC BY 4.0",
+   "author": "getoutlines.com",
+   "kind": "schematic side drawing (orthographic-like)",
+   "downloaded": "prior session"
+  }
+ ],
+ "manifest": [
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "real-front",
+   "local_basename_if_included": "REAL_2016_Prius_front_Karlis_Dambrans_CC_BY_2.jpg",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_fv.jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "Kārlis Dambrāns",
+   "use_and_limitations": "Downloaded (from prior Claude project); frontal real-world reference, not orthographic"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "front-3q",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:2016_Prius_4th_gen_BSB_2635.jpg",
+   "rights_or_license": "CC BY-SA 4.0",
+   "author_or_holder": "Mariordo",
+   "use_and_limitations": "External; frontal view; verify market variant"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "front-straight",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_Prius_Front_by_Emotional-Led_New.jpg",
+   "rights_or_license": "CC BY-SA 4.0",
+   "author_or_holder": "Kotaro Negawa",
+   "use_and_limitations": "External; useful front proportions"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "side",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(1).jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "Kārlis Dambrāns",
+   "use_and_limitations": "External; oblique car views, not measured orthographic"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "front-3q",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_(ZVW50L)_Hybrid_liftback_(2016-04-02)_01.jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "see source page",
+   "use_and_limitations": "External; ZVW50L, visually related not proof of US ZVW51"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "front-3q",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(2).jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "Kārlis Dambrāns",
+   "use_and_limitations": "External; stock body"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "rear",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_rear.JPG",
+   "rights_or_license": "CC BY-SA 4.0",
+   "author_or_holder": "see source page",
+   "use_and_limitations": "External; rear contours"
+  },
+  {
+   "phase": "00_GLOBAL_REFERENCES",
+   "topic": "technical-dimensions",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/prius/2017_prius_ebrochure.pdf",
+   "rights_or_license": "Toyota publication; reference link only",
+   "author_or_holder": "Toyota",
+   "use_and_limitations": "2017 brochure for dimensions; 4540x1760x1475 mm wheelbase 2700"
+  },
+  {
+   "phase": "02_HEADLIGHTS",
+   "topic": "detached-pair",
+   "local_basename_if_included": "",
+   "source_page_url": "https://auctions.yahoo.co.jp/jp/auction/t1118400180",
+   "rights_or_license": "Unknown / marketplace photo",
+   "author_or_holder": "seller",
+   "use_and_limitations": "Detached left+right front lamp; verify pre-facelift and variants"
+  },
+  {
+   "phase": "02_HEADLIGHTS",
+   "topic": "detached-front-back",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.masrefacciones.mx/352219-generica-faro-derecho-toyota-prius-2016-2017-prius-0-0/p",
+   "rights_or_license": "Unknown / commercial",
+   "author_or_holder": "seller",
+   "use_and_limitations": "Detached aftermarket right lamp with backside; do not assume OEM identical"
+  },
+  {
+   "phase": "02_HEADLIGHTS",
+   "topic": "lamp-back",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.ebay.com/itm/365810879832",
+   "rights_or_license": "Unknown / marketplace",
+   "author_or_holder": "seller",
+   "use_and_limitations": "Separate rear view headlight; aftermarket and fitment to confirm"
+  },
+  {
+   "phase": "02_HEADLIGHTS",
+   "topic": "lamp-removal",
+   "local_basename_if_included": "",
+   "source_page_url": "https://minkara.carview.co.jp/userid/3087610/car/2705221/5156199/note.aspx",
+   "rights_or_license": "Unknown / user-upload",
+   "author_or_holder": "user",
+   "use_and_limitations": "Lamp mounting geometry photo, context"
+  },
+  {
+   "phase": "02_HEADLIGHTS",
+   "topic": "headlamp-parts",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.toyotapartsnow.com/parts-list/2018-toyota-prius/headlights-lighting/headlamps",
+   "rights_or_license": "Unknown / catalog",
+   "author_or_holder": "parts site",
+   "use_and_limitations": "Exploded components, may include spec differences"
+  },
+  {
+   "phase": "03_HOOD_FENDERS",
+   "topic": "hood-fender-exploded",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/prius-38345/zvw52-55910/zvw52l-ahxgba-917626/hood-front-fender-17832946",
+   "rights_or_license": "Unknown / catalog",
+   "author_or_holder": "Megazip",
+   "use_and_limitations": "ZVW52 PLUG-IN diagram, not exact ZVW51; reference only"
+  },
+  {
+   "phase": "03_HOOD_FENDERS",
+   "topic": "real-exposed-frame",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.carcon.co.jp/shop-report/shop-05280107/detail/4868/",
+   "rights_or_license": "Unknown / workshop",
+   "author_or_holder": "Carcon",
+   "use_and_limitations": "Bumper removed exposes headlamp/fender and crash structure"
+  },
+  {
+   "phase": "04_FRONT_BUMPER",
+   "topic": "detached-stock",
+   "local_basename_if_included": "",
+   "source_page_url": "https://autoparts.beforward.jp/detail/Body-Parts/Bumpers-Front/PA96106734/",
+   "rights_or_license": "Unknown / marketplace",
+   "author_or_holder": "BE FORWARD",
+   "use_and_limitations": "Detached 2016 ZVW51 factory bumper, good standalone object photo"
+  },
+  {
+   "phase": "04_FRONT_BUMPER",
+   "topic": "bumper-removal",
+   "local_basename_if_included": "",
+   "source_page_url": "https://car-diy.jp/f/prius_50_front_bumper.html",
+   "rights_or_license": "Unknown / workshop",
+   "author_or_holder": "Car-DIY",
+   "use_and_limitations": "Progressive removal with fitting edge views"
+  },
+  {
+   "phase": "04_FRONT_BUMPER",
+   "topic": "body-without-bumper",
+   "local_basename_if_included": "",
+   "source_page_url": "https://www.goo-net.com/pit/shop/0123736/blog/588071",
+   "rights_or_license": "Unknown / workshop",
+   "author_or_holder": "Goo-net",
+   "use_and_limitations": "2016-era ZVW50 front without bumper; topology contextual"
+  },
+  {
+   "phase": "04_FRONT_BUMPER",
+   "topic": "bumper-OEM-parts",
+   "local_basename_if_included": "",
+   "source_page_url": "https://toyota.oempartsonline.com/v-2016-toyota-prius--three--1-8l-l4-electric-gas/body--bumper-and-components-front",
+   "rights_or_license": "Unknown / catalog",
+   "author_or_holder": "Toyota OEM Parts Online",
+   "use_and_limitations": "Parts scheme; not manufacturing drawing"
+  },
+  {
+   "phase": "04_FRONT_BUMPER",
+   "topic": "bumper-repair-manual",
+   "local_basename_if_included": "",
+   "source_page_url": "https://attachments.priuschat.com/attachment-files/2019/12/179890_Front_Bumper.pdf",
+   "rights_or_license": "Manual, redistribution unverified",
+   "author_or_holder": "Toyota manual via PriusChat",
+   "use_and_limitations": "Schematic and assembly; do not treat as downloadable and redistributable without permission"
+  },
+  {
+   "phase": "05_DOORS_MIRRORS_REAR",
+   "topic": "real-body-detail",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_details_2.jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "see source page",
+   "use_and_limitations": "Real-world details"
+  },
+  {
+   "phase": "05_DOORS_MIRRORS_REAR",
+   "topic": "rear-full",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_rear.JPG",
+   "rights_or_license": "CC BY-SA 4.0",
+   "author_or_holder": "see source page",
+   "use_and_limitations": "Rear geometry"
+  },
+  {
+   "phase": "05_DOORS_MIRRORS_REAR",
+   "topic": "interior-optional",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_interior_4.jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "Kārlis Dambrāns",
+   "use_and_limitations": "Optional; interior deliberately low priority"
+  },
+  {
+   "phase": "06_WHEELS_LIFT",
+   "topic": "stock-car-side",
+   "local_basename_if_included": "",
+   "source_page_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius.jpg",
+   "rights_or_license": "CC BY 2.0",
+   "author_or_holder": "see source page",
+   "use_and_limitations": "Stock wheel arches, ride height reference"
+  },
+  {
+   "phase": "06_WHEELS_LIFT",
+   "topic": "visual-goal",
+   "local_basename_if_included": "",
+   "source_page_url": "USER_VISUAL_REFERENCE_original_AI.jpg",
+   "rights_or_license": "user-supplied attachment",
+   "author_or_holder": "user",
+   "use_and_limitations": "Visual style only; generated wheel size not measurable"
+  }
+ ]
+}

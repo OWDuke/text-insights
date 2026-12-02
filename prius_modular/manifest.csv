@@ -1,0 +1,26 @@
+﻿phase,topic,local_basename_if_included,source_page_url,rights_or_license,author_or_holder,use_and_limitations
+00_GLOBAL_REFERENCES,real-front,REAL_2016_Prius_front_Karlis_Dambrans_CC_BY_2.jpg,https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_fv.jpg,CC BY 2.0,Kārlis Dambrāns,"Downloaded (from prior Claude project); frontal real-world reference, not orthographic"
+00_GLOBAL_REFERENCES,front-3q,,https://commons.wikimedia.org/wiki/File:2016_Prius_4th_gen_BSB_2635.jpg,CC BY-SA 4.0,Mariordo,External; frontal view; verify market variant
+00_GLOBAL_REFERENCES,front-straight,,https://commons.wikimedia.org/wiki/File:TOYOTA_Prius_Front_by_Emotional-Led_New.jpg,CC BY-SA 4.0,Kotaro Negawa,External; useful front proportions
+00_GLOBAL_REFERENCES,side,,https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(1).jpg,CC BY 2.0,Kārlis Dambrāns,"External; oblique car views, not measured orthographic"
+00_GLOBAL_REFERENCES,front-3q,,https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_(ZVW50L)_Hybrid_liftback_(2016-04-02)_01.jpg,CC BY 2.0,see source page,"External; ZVW50L, visually related not proof of US ZVW51"
+00_GLOBAL_REFERENCES,front-3q,,https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_(2).jpg,CC BY 2.0,Kārlis Dambrāns,External; stock body
+00_GLOBAL_REFERENCES,rear,,https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_rear.JPG,CC BY-SA 4.0,see source page,External; rear contours
+00_GLOBAL_REFERENCES,technical-dimensions,,https://www.toyotacertified.com/content/dam/tcuv/sections/brochures/en/prius/2017_prius_ebrochure.pdf,Toyota publication; reference link only,Toyota,2017 brochure for dimensions; 4540x1760x1475 mm wheelbase 2700
+02_HEADLIGHTS,detached-pair,,https://auctions.yahoo.co.jp/jp/auction/t1118400180,Unknown / marketplace photo,seller,Detached left+right front lamp; verify pre-facelift and variants
+02_HEADLIGHTS,detached-front-back,,https://www.masrefacciones.mx/352219-generica-faro-derecho-toyota-prius-2016-2017-prius-0-0/p,Unknown / commercial,seller,Detached aftermarket right lamp with backside; do not assume OEM identical
+02_HEADLIGHTS,lamp-back,,https://www.ebay.com/itm/365810879832,Unknown / marketplace,seller,Separate rear view headlight; aftermarket and fitment to confirm
+02_HEADLIGHTS,lamp-removal,,https://minkara.carview.co.jp/userid/3087610/car/2705221/5156199/note.aspx,Unknown / user-upload,user,"Lamp mounting geometry photo, context"
+02_HEADLIGHTS,headlamp-parts,,https://www.toyotapartsnow.com/parts-list/2018-toyota-prius/headlights-lighting/headlamps,Unknown / catalog,parts site,"Exploded components, may include spec differences"
+03_HOOD_FENDERS,hood-fender-exploded,,https://www.megazip.ru/zapchasti-dlya-avtomobilej/toyota/prius-38345/zvw52-55910/zvw52l-ahxgba-917626/hood-front-fender-17832946,Unknown / catalog,Megazip,"ZVW52 PLUG-IN diagram, not exact ZVW51; reference only"
+03_HOOD_FENDERS,real-exposed-frame,,https://www.carcon.co.jp/shop-report/shop-05280107/detail/4868/,Unknown / workshop,Carcon,Bumper removed exposes headlamp/fender and crash structure
+04_FRONT_BUMPER,detached-stock,,https://autoparts.beforward.jp/detail/Body-Parts/Bumpers-Front/PA96106734/,Unknown / marketplace,BE FORWARD,"Detached 2016 ZVW51 factory bumper, good standalone object photo"
+04_FRONT_BUMPER,bumper-removal,,https://car-diy.jp/f/prius_50_front_bumper.html,Unknown / workshop,Car-DIY,Progressive removal with fitting edge views
+04_FRONT_BUMPER,body-without-bumper,,https://www.goo-net.com/pit/shop/0123736/blog/588071,Unknown / workshop,Goo-net,2016-era ZVW50 front without bumper; topology contextual
+04_FRONT_BUMPER,bumper-OEM-parts,,https://toyota.oempartsonline.com/v-2016-toyota-prius--three--1-8l-l4-electric-gas/body--bumper-and-components-front,Unknown / catalog,Toyota OEM Parts Online,Parts scheme; not manufacturing drawing
+04_FRONT_BUMPER,bumper-repair-manual,,https://attachments.priuschat.com/attachment-files/2019/12/179890_Front_Bumper.pdf,"Manual, redistribution unverified",Toyota manual via PriusChat,Schematic and assembly; do not treat as downloadable and redistributable without permission
+05_DOORS_MIRRORS_REAR,real-body-detail,,https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_details_2.jpg,CC BY 2.0,see source page,Real-world details
+05_DOORS_MIRRORS_REAR,rear-full,,https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius_rear.JPG,CC BY-SA 4.0,see source page,Rear geometry
+05_DOORS_MIRRORS_REAR,interior-optional,,https://commons.wikimedia.org/wiki/File:Toyota_Prius_2016_interior_4.jpg,CC BY 2.0,Kārlis Dambrāns,Optional; interior deliberately low priority
+06_WHEELS_LIFT,stock-car-side,,https://commons.wikimedia.org/wiki/File:2016_Toyota_Prius.jpg,CC BY 2.0,see source page,"Stock wheel arches, ride height reference"
+06_WHEELS_LIFT,visual-goal,,USER_VISUAL_REFERENCE_original_AI.jpg,user-supplied attachment,user,Visual style only; generated wheel size not measurable

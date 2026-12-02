@@ -1,0 +1,34 @@
+{
+ "stage": "00_GLOBAL_REFERENCES",
+ "status": "PENDING_REVIEW",
+ "gate_checklist": {
+  "all dimensions documented": "yes - dimensions.json + evidence.md (factory values indirect: brochure blocked, cross-checked with listings)",
+  "reference overlays tagged perspective": "yes - board and overlays labelled PERSPECTIVE",
+  "no invented mount points": "yes - none modelled"
+ },
+ "deliverables": [
+  "00_global/dimensions.json",
+  "00_global/sources.json",
+  "00_global/cameras.json",
+  "00_global/cameras.blend",
+  "00_global/reference_board.png",
+  "00_global/evidence.md",
+  "00_global/renders/00_FRONT.png",
+  "00_global/renders/00_SIDE.png",
+  "00_global/renders/00_FRONT_3Q.png",
+  "00_global/renders/00_WIREFRAME.png",
+  "00_global/renders/00_OVERLAY_REAL_side_left_Dambrans_CC_BY_2.png",
+  "00_global/renders/00_OVERLAY_REAL_front_Dambrans_CC_BY_2.png"
+ ],
+ "scripts": [
+  "scripts/s00_measure.py",
+  "scripts/s00_build_rig.py",
+  "scripts/vcs_common.py",
+  "scripts/compose.py"
+ ],
+ "open_issues": [
+  "Factory brochure not re-read (HTTP 403 from toyotacertified.com)",
+  "Overhang split and tracks ESTIMATED"
+ ],
+ "reviewer_decision": null
+}

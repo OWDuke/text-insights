@@ -1,0 +1,8 @@
+{
+ "log": [
+  "iter 0: mean |dx| 2.7 px, max 31.0 px (n=404 rows)",
+  "iter 1: mean |dx| 2.4 px, max 31.0 px (n=404 rows)",
+  "iter 2: mean |dx| 2.2 px, max 31.0 px (n=404 rows)",
+  "iter 3: mean |dx| 2.1 px, max 32.0 px (n=404 rows)"
+ ]
+}

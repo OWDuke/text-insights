@@ -1,0 +1,35 @@
+{
+ "frame": "+X forward, +Y left, +Z up, metres; origin ground below front axle",
+ "spec_2017_us": {
+  "length": 4.54,
+  "width_without_mirrors": 1.76,
+  "height_stock": 1.475,
+  "wheelbase": 2.7,
+  "status": "FACTORY (per README.ua.md, Toyota 2017 brochure); brochure URL returned HTTP 403 to this environment, so not re-read here. Cross-check: 2017 Prius listings 178.7 in / 69.3 in / 58.1 in / 106.3 in = 4539 / 1760 / 1476 / 2700 mm."
+ },
+ "derived": {
+  "front_overhang": 0.9468,
+  "rear_overhang": 0.8932,
+  "status": "ESTIMATED: total overhang 1.840 m from spec, split by blueprint ratio"
+ },
+ "blueprint_vertical_scale_m_per_px": 0.0028529980657640234,
+ "track_front": 1.53,
+ "track_rear": 1.54,
+ "track_status": "ESTIMATED: published listing (front 60.2 in); rear assumed",
+ "ground_clearance": 0.13,
+ "ground_clearance_status": "ESTIMATED: listing 5.1 in",
+ "stock_tyre": "195/65R15 (radius 0.317 unloaded, ~0.305 loaded) ESTIMATED for Two/Three trims",
+ "arches": [
+  {
+   "X": 0.0,
+   "Zc": 0.3181092843326886,
+   "r": 0.362330754352031
+  },
+  {
+   "X": -2.7,
+   "Zc": 0.3181092843326886,
+   "r": 0.3480657640232109
+  }
+ ],
+ "side_camera_reproj_px": 2.120319242822804
+}
