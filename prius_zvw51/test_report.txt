@@ -1,10 +1,10 @@
 Front_Bumper collection objects: ['FB_Cutter_Fog_Housing_L', 'FB_Cutter_Fog_Housing_R', 'FB_Cutter_LowerGrille', 'FB_Cutter_UpperGrille', 'Front_Bumper', 'Front_Bumper_Emblem', 'Front_Bumper_Emblem_Cover', 'Front_Bumper_Flanges', 'Front_Bumper_Fog_Housing_L_Back', 'Front_Bumper_Fog_Housing_L_LEDs', 'Front_Bumper_Fog_Housing_R_Back', 'Front_Bumper_Fog_Housing_R_LEDs', 'Front_Bumper_LowerGrille_Insert', 'Front_Bumper_LowerGrille_Mesh', 'Front_Bumper_UpperGrille_Insert', 'Front_Bumper_UpperGrille_Mesh']
 Other mesh objects: 47
 TEST dependencies of body on bumper: PASS (none)
-Front_Bumper: verts=13590 faces=12652 non_manifold_edges=66 bbox_mm X[-878,878] Y[-960,-208] Z[209,795] (world, body raised)
-Front_Bumper_Flanges: verts=1640 faces=860 non_manifold_edges=0 bbox_mm X[-759,759] Y[-960,-647] Z[291,614] (world, body raised)
+Front_Bumper: verts=13484 faces=12524 non_manifold_edges=44 bbox_mm X[-842,842] Y[-960,-208] Z[209,758] (world, body raised)
+Front_Bumper_Flanges: verts=1658 faces=864 non_manifold_edges=0 bbox_mm X[-770,770] Y[-960,-565] Z[289,614] (world, body raised)
 TEST hide bumper -> other meshes unchanged: PASS
 TEST delete bumper -> other meshes unchanged: PASS
 TEST re-import exported OBJ as replacement: imported objects = ['Front_Bumper', 'Front_Bumper_Emblem', 'Front_Bumper_Emblem_Cover', 'Front_Bumper_Flanges', 'Front_Bumper_Fog_Housing_L_Back', 'Front_Bumper_Fog_Housing_L_LEDs', 'Front_Bumper_Fog_Housing_R_Back', 'Front_Bumper_Fog_Housing_R_LEDs', 'Front_Bumper_LowerGrille_Insert', 'Front_Bumper_LowerGrille_Mesh', 'Front_Bumper_UpperGrille_Insert', 'Front_Bumper_UpperGrille_Mesh']
-  replacement fascia Front_Bumper: world Z range mm [146,731]
-STL: 1.5 MB, 30600 triangles (binary, mm)
+  replacement fascia Front_Bumper: world Z range mm [146,694]
+STL: 1.5 MB, 30386 triangles (binary, mm)
